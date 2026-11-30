@@ -7,17 +7,15 @@
 
 ### Intergovernmental Transfers, Debt Sustainability, and Credit Utilization: Evidence from Colombian Municipalities (2002–2023)
 
+This research examines the relationship between intergovernmental transfers, municipal debt sustainability, and credit utilization in Colombia from 2002 to 2023, focusing on the General System of Participations (SGP) and the fiscal framework established by Law 358 of 1997. Using municipal-level panel data and econometric methods, the study explores whether intergovernmental transfers reduce the need for borrowing or expand regulatory borrowing capacity, considering earmarking restrictions and differences in municipal fiscal capacity.
+
 *Master's Thesis in Applied Economics — Universidad de los Andes*
 
 **Advisors:** Mauricio Villamizar and Javier Pérez.
 
-This research examines how intergovernmental transfers affect municipal debt sustainability and credit utilization in Colombia, considering the fiscal framework established by Law 358 of 1997.
+**Research areas:** Subnational Public Finance, Public Policy, Fiscal Decentralization, and Applied Econometrics.
 
-The study uses municipal-level panel data from 2002 to 2023 to explore the relationship between fiscal transfers, borrowing capacity, and credit utilization.
-
-**Research areas:** Public Finance, Fiscal Decentralization, and Applied Economics.
-
-**Status:** Work in Progress.
+**Status:** [Work in Progress](https://github.com/Laurarivera34/MunicipalDebt-Colombia)
 
 ---
 
@@ -27,7 +25,7 @@ The study uses municipal-level panel data from 2002 to 2023 to explore the relat
 
 *Undergraduate Thesis in Economics — Universidad Autónoma de Bucaramanga (UNAB)*
 
-**Advisors:** Jhon Alexis Díaz Contreras y Yudy Adriana Gamboa Vesga
+**Advisors:** Jhon Alexis Díaz Contreras and Yudy Adriana Gamboa Vesga
 
 This thesis aims to estimate the socio-political factors that affected the performance of city councilors in Bogotá and Bucaramanga during 2018. To achieve this, the study combines a comprehensive literature review with data from the Bogotá Cómo Vamos and Bucaramanga Cómo Vamos initiatives. Furthermore, a Multiple Linear Regression (MLR) model was developed to determine the causal effect of education and other socio-political characteristics on the representatives' performance. The main findings demonstrate that higher levels of education have a statistically significant and positive effect on the execution of their legislative duties.
 
@@ -39,7 +37,7 @@ This thesis aims to estimate the socio-political factors that affected the perfo
 
 ### Economic Internationalization Policies: A Case Study of Antioquia, Bogotá, and Santander
 
-* Economics Undergraduate Research Group — Universidad Autónoma de Bucaramanga (UNAB)*
+*Economics Undergraduate Research Group — Universidad Autónoma de Bucaramanga (UNAB)*
 
 **Advisor:** Yudy Adriana Gamboa Vesga
 
