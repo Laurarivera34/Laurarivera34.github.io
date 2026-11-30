@@ -1,3 +1,11 @@
+/* Color palette */
+
+:root {
+    --primary: #722F37;
+    --background: #ffffff;
+    --text: #222222;
+    --secondary: #777777;
+}
 
 * {
     box-sizing: border-box;
@@ -6,17 +14,17 @@
 body {
     margin: 0;
     font-family: Arial, Helvetica, sans-serif;
-    background-color: #ffffff;
-    color: #222222;
+    background-color: var(--background);
+    color: var(--text);
     font-size: 16px;
-    line-height: 1.7;
+    line-height: 1.6;
 }
 
 /* Navigation menu */
 
 nav {
-    background-color: #18364a;
-    padding: 15px 7%;
+    background-color: var(--primary);
+    padding: 12px 7%;
     display: flex;
     justify-content: flex-end;
     flex-wrap: wrap;
@@ -37,14 +45,14 @@ nav a:hover {
 
 .container {
     max-width: 1250px;
-    margin: 50px auto;
+    margin: 45px auto;
     padding: 0 30px;
     display: grid;
     grid-template-columns: 260px 1fr;
-    gap: 65px;
+    gap: 50px;
 }
 
-/* Personal information */
+/* Personal profile */
 
 .sidebar {
     text-align: left;
@@ -55,18 +63,20 @@ nav a:hover {
     height: 220px;
     object-fit: cover;
     border-radius: 50%;
+    display: block;
+    margin-bottom: 20px;
 }
 
 .sidebar h1 {
     font-size: 30px;
-    color: #18364a;
-    margin-bottom: 5px;
-    line-height: 1.2;
+    color: var(--primary);
+    margin: 15px 0 8px;
+    line-height: 1.15;
 }
 
 .sidebar h3 {
     font-size: 17px;
-    margin-bottom: 10px;
+    margin: 8px 0;
 }
 
 .sidebar p {
@@ -77,18 +87,21 @@ nav a:hover {
 /* Main content */
 
 .content p {
-    margin-bottom: 22px;
+    margin-top: 10px;
+    margin-bottom: 24px;
 }
 
 h2 {
-    color: #18364a;
+    color: var(--primary);
     font-size: 23px;
     font-weight: 500;
     margin-top: 35px;
 }
 
+/* Links */
+
 a {
-    color: #24688e;
+    color: var(--primary);
     text-decoration: none;
 }
 
@@ -100,12 +113,16 @@ a:hover {
     margin-top: 20px;
 }
 
+.social-links a {
+    line-height: 1.9;
+}
+
 /* Footer */
 
 footer {
     text-align: center;
     padding: 25px;
-    color: #777777;
+    color: var(--secondary);
     font-size: 13px;
     border-top: 1px solid #eeeeee;
 }
@@ -116,13 +133,14 @@ footer {
 
     nav {
         justify-content: center;
-        gap: 15px;
+        gap: 18px;
     }
 
     .container {
         grid-template-columns: 1fr;
-        gap: 25px;
+        gap: 30px;
         margin: 30px auto;
+        padding: 0 20px;
     }
 
     .sidebar {
@@ -132,5 +150,6 @@ footer {
     .profile-photo {
         width: 180px;
         height: 180px;
+        margin: 0 auto 20px;
     }
 }
