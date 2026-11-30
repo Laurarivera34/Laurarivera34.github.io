@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>{{ page.title }} | {{ site.title }}</title>
+
+    <link rel="stylesheet"
+          href="{{ '/style.css' | relative_url }}">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- Navigation menu -->
+
+    <nav>
+
+        {% for item in site.navigation %}
+
+        <a href="{{ item.url | relative_url }}">
+            {{ item.title }}
+        </a>
+
+        {% endfor %}
+
+    </nav>
+
+    <main class="container">
+
+        <!-- Personal profile -->
+
+        <aside class="sidebar">
+
+            <img
+                src="{{ site.author.photo | relative_url }}"
+                alt="{{ site.author.name }}"
+                class="profile-photo">
+
+            <h1>{{ site.author.name }}</h1>
+
+            <h3>{{ site.author.university }}</h3>
+
+            <p>Economist &amp; Finance Specialist</p>
+
+            <p>{{ site.author.position }}</p>
+
+            <p>
+                <i class="fa-solid fa-location-dot"></i>
+                {{ site.author.location }}
+            </p>
+
+            <div class="social-links">
+
+                <p>
+                    <a href="https://github.com/{{ site.author.github }}"
+                       target="_blank" rel="noopener">
+
+                        <i class="fa-brands fa-github"></i>
+                        GitHub
+
+                    </a>
+                </p>
+
+                <p>
+                    <a href="{{ site.author.cv | relative_url }}"
+                       target="_blank" rel="noopener">
+
+                        <i class="fa-solid fa-file-pdf"></i>
+                        Curriculum Vitae
+
+                    </a>
+                </p>
+
+            </div>
+
+        </aside>
+
+        <!-- Page content -->
+
+        <section class="content">
+
+            {{ content }}
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        &copy; {{ site.time | date: '%Y' }}
+        {{ site.author.name }}
+
+    </footer>
+
+</body>
+
+</html>
