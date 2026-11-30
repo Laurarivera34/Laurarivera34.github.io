@@ -1,7 +1,4 @@
 ---
-layout: default
-title: Home
-permalink: /
 ---
 
 I am an Economist and Finance Specialist, currently pursuing a Master's degree in Applied Economics at [Universidad de los Andes](https://uniandes.edu.co/).
