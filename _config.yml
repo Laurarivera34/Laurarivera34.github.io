@@ -14,10 +14,13 @@ lang: en
 
 author:
   name: Laura Rivera
-  university: Universidad de los Andes
+  university: University of Los Andes
   position: MSc Student in Applied Economics
   location: Bogotá, Colombia
   github: Laurarivera34
+  email: "ls.riveras1@uniandes.edu.co"
+  email_personal: "lriveras828@gmail.com"
+  linkedin: "https://www.linkedin.com/in/laurariverasanabria/"
   photo: /assets/profile.jpg
   cv: /assets/CV.pdf
 
