@@ -1,7 +1,4 @@
 ---
-layout: default
-title: Applied Projects
-permalink: /projects.html
 ---
 
 # Applied Projects
