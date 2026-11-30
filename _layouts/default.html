@@ -9,7 +9,7 @@
     <meta name="viewport"
           content="width=device-width, initial-scale=1.0">
 
-    <title>{{ page.title }} | {{ site.title }}</title>
+    <title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
 
     <link rel="stylesheet"
           href="{{ '/style.css' | relative_url }}">
@@ -54,30 +54,42 @@
 
             <p>{{ site.author.position }}</p>
 
-            <p>
-                <i class="fa-solid fa-location-dot"></i>
-                {{ site.author.location }}
-            </p>
+            <!-- Contact information -->
 
             <div class="social-links">
 
                 <p>
-                    <a href="https://github.com/{{ site.author.github }}"
-                       target="_blank" rel="noopener">
+                    <i class="fa-solid fa-location-dot"></i>
+                    {{ site.author.location }}
+                </p>
 
-                        <i class="fa-brands fa-github"></i>
-                        GitHub
-
+                <p>
+                    <i class="fa-solid fa-envelope"></i>
+                    <a href="mailto:{{ site.author.email }}">
+                        {{ site.author.email | replace: '@', ' (at) ' }}
                     </a>
                 </p>
 
                 <p>
-                    <a href="{{ site.author.cv | relative_url }}"
+                    <i class="fa-solid fa-envelope"></i>
+                    <a href="mailto:{{ site.author.email_personal }}">
+                        {{ site.author.email_personal | replace: '@', ' (at) ' }}
+                    </a>
+                </p>
+
+                <p>
+                    <i class="fa-brands fa-github"></i>
+                    <a href="https://github.com/{{ site.author.github }}"
                        target="_blank" rel="noopener">
+                        {{ site.author.github }}
+                    </a>
+                </p>
 
-                        <i class="fa-solid fa-file-pdf"></i>
-                        Curriculum Vitae
-
+                <p>
+                    <i class="fa-brands fa-linkedin"></i>
+                    <a href="{{ site.author.linkedin }}"
+                       target="_blank" rel="noopener">
+                        LinkedIn
                     </a>
                 </p>
 
