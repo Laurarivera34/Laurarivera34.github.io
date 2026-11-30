@@ -45,6 +45,6 @@ This paper presents the preliminary findings of a study analyzing the economic i
 
 Research areas: International Economics, Public Policy, and Regional Economics.
 
-[Institutional Repository](https://repositorioslatinoamericanos.uchile.cl/items/473509f5-e9bc-4020-a5f4-c600c1ad95ba)
+[Full Paper (in Spanish)](https://repository.unab.edu.co/server/api/core/bitstreams/11ab78d0-b4a5-4b83-9492-a9ec50605b57/content) | [Institutional Repository](https://repositorioslatinoamericanos.uchile.cl/items/473509f5-e9bc-4020-a5f4-c600c1ad95ba)
 
 
