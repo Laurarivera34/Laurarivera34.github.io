@@ -3,7 +3,7 @@
 
 I am an Economist and Finance Specialist, currently pursuing a Master's degree in Applied Economics at [Universidad de los Andes](https://uniandes.edu.co/).
 
-I currently work in public debt and multilateral financing at Bogotá's District Secretariat of Finance. Previously, I worked at Colombia's Ministry of Finance and Public Credit and Central Bank.
+I currently work in public debt and multilateral financing at [Bogotá's District Secretariat of Finance](https://www.haciendabogota.gov.co/es/). Previously, I worked at [Colombia's Ministry of Finance and Public Credit](https://www.minhacienda.gov.co/) and the [Central Bank of Colombia (Banco de la República)](https://www.banrep.gov.co/en).
 
 My research interests lie in Public Policy, Economic Inequality, International Economics, and Data Science, with a particular interest in Big Data and Machine Learning.
 
