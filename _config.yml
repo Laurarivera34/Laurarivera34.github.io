@@ -1,0 +1,53 @@
+
+# Website information
+
+title: Laura Rivera
+name: Laura Rivera
+description: Economist and Finance Specialist
+
+url: "https://laurarivera34.github.io"
+baseurl: ""
+
+lang: en
+
+# Academic information
+
+author:
+  name: Laura Rivera
+  university: Universidad de los Andes
+  position: MSc Student in Applied Economics
+  location: Bogotá, Colombia
+  github: Laurarivera34
+  photo: /assets/profile.jpg
+  cv: /assets/CV.pdf
+
+# Jekyll configuration
+
+markdown: kramdown
+
+kramdown:
+  input: GFM
+  math_engine: mathjax
+
+# Default layout
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+
+# Navigation menu
+
+navigation:
+  - title: Home
+    url: /
+
+  - title: CV
+    url: /assets/CV.pdf
+
+  - title: Research
+    url: /research.html
+
+  - title: Applied Projects
+    url: /projects.html
